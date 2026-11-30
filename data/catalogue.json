@@ -698,6 +698,49 @@
      "Capitalisme & croissance"
     ],
     "w": "Sélection de départ · économie et logistique du monde réel"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Money & Macro",
+    "d": 688,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "jKF8b3Yp_q4",
+    "l": "en",
+    "p": "2026-11-29",
+    "t": "The real reason Sánchez just lost",
+    "tags": [
+     "Capitalisme & croissance"
+    ],
+    "w": "Sélection de départ · macroéconomie par un économiste"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Money & Macro",
+    "d": 1294,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "VMRX0lGeSTQ",
+    "l": "en",
+    "p": "2026-11-27",
+    "t": "Is China becoming the next Japan after all?",
+    "tags": [
+     "Capitalisme & croissance"
+    ],
+    "w": "Sélection de départ · macroéconomie par un économiste"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Heu?reka",
+    "d": 1774,
+    "id": "4SIjD0S7gEE",
+    "l": "fr",
+    "p": "2026-11-24",
+    "t": "Pourquoi la France emprunte-t-elle aussi cher ?",
+    "tags": [
+     "Politique française"
+    ],
+    "w": "Sélection de départ · référence de la vulgarisation économique en français"
    }
   ],
   "label": "Économie",
@@ -779,7 +822,8 @@
     "tags": [
      "Énergie"
     ],
-    "w": "Ton choix · énergie et climat par Jancovici"
+    "w": "Ton choix · énergie et climat par Jancovici",
+    "x": 1
    },
    {
     "a": "2026-11-06",
@@ -792,7 +836,8 @@
     "tags": [
      "Énergie"
     ],
-    "w": "Ton choix · énergie et climat par Jancovici"
+    "w": "Ton choix · énergie et climat par Jancovici",
+    "x": 1
    },
    {
     "a": "2026-11-06",
@@ -805,7 +850,8 @@
     "tags": [
      "Énergie"
     ],
-    "w": "Ton choix · énergie et climat par Jancovici"
+    "w": "Ton choix · énergie et climat par Jancovici",
+    "x": 1
    },
    {
     "a": "2026-11-06",
@@ -818,7 +864,8 @@
     "tags": [
      "Énergie"
     ],
-    "w": "Ton choix · énergie et climat par Jancovici"
+    "w": "Ton choix · énergie et climat par Jancovici",
+    "x": 1
    },
    {
     "a": "2026-11-06",
@@ -2124,7 +2171,7 @@
    {
     "a": "2026-11-23",
     "c": "Finary",
-    "d": 1385,
+    "d": 1378,
     "id": "3xuS8R09ztY",
     "l": "fr",
     "p": "2026-11-22",
@@ -2170,6 +2217,63 @@
     "l": "en",
     "p": "2026-11-21",
     "t": "Why Would Anyone Spend $1 Billion on GTA 6?",
+    "tags": [
+     "Bourse"
+    ],
+    "w": "Sélection de départ · ex-gérant de fonds, finance et marchés"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Finary",
+    "d": 1247,
+    "id": "VlDYgxXtWv8",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "Il gagne 6 480 € par mois et n'a plus d'épargne",
+    "tags": [
+     "Bourse"
+    ],
+    "w": "Ton choix · patrimoine et investissement expliqués"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Finary",
+    "d": 1003,
+    "id": "klp_tf63xlo",
+    "l": "fr",
+    "p": "2026-11-25",
+    "t": "ETF : comment ça marche (vraiment) ?",
+    "tags": [
+     "Bourse",
+     "ETF & placement"
+    ],
+    "w": "Ton choix · patrimoine et investissement expliqués"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "The Plain Bagel",
+    "d": 1030,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "bR2sb-QinFg",
+    "l": "en",
+    "p": "2026-11-27",
+    "t": "What's Going On With Markets?",
+    "tags": [
+     "Bourse"
+    ],
+    "w": "Sélection de départ · bases de l'investissement, analyste financier"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Patrick Boyle",
+    "d": 2659,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "bUG55deqDXE",
+    "l": "en",
+    "p": "2026-11-28",
+    "t": "\"We May Have Just Nationalized Nvidia\"",
     "tags": [
      "Bourse"
     ],
@@ -2965,7 +3069,7 @@
    {
     "a": "2026-11-23",
     "c": "VA Plus",
-    "d": 2366,
+    "d": 2356,
     "id": "RWdPtRJj_zc",
     "l": "fr",
     "p": "2026-11-22",
@@ -3015,6 +3119,97 @@
      "Géopolitique"
     ],
     "w": "Sélection de départ · géographie et géopolitique"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Sarah Knafo",
+    "d": 911,
+    "id": "UaiZRoBl4Ao",
+    "l": "fr",
+    "p": "2026-11-23",
+    "t": "Sarah Knafo sur RTL : Je demande à M. Lecornu le coût des aides sociales aux étrangers !",
+    "tags": [
+     "Politique française"
+    ],
+    "w": "Ton choix · prises de parole de Sarah Knafo"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "LEGEND",
+    "d": 7731,
+    "id": "5MKOfQapns8",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "ARTHUR : IL VIT SOUS HAUTE PROTECTION 24H/24 DEPUIS LES ATTAQUES DU 7 OCTOBRE ! IL RACONTE TOUT",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "LEGEND",
+    "d": 5133,
+    "id": "hUO2M5hJWls",
+    "l": "fr",
+    "p": "2026-11-27",
+    "t": "INTELLIGENCE ARTIFICIELLE : IL NE FAIT PLUS RIEN DEPUIS QU’UNE IA A PRIS LE CONTRÔLE DE SA VIE",
+    "tags": [
+     "IA"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "LEGEND",
+    "d": 5452,
+    "id": "hbt3183Gy5s",
+    "l": "fr",
+    "p": "2026-11-25",
+    "t": "AMOUREUSE OBSESSIONNELLE : ELLE L’A TRAQUÉ, HARCELÉ ET AGRESSÉ PENDANT 3 ANS, JOUR ET NUIT",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "VA Plus",
+    "d": 1014,
+    "id": "hHuiGHyuqYA",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "L’État contre Némésis ? Immersion en manifestation",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "VA Plus",
+    "d": 2739,
+    "id": "VGaNuX3nhio",
+    "l": "fr",
+    "p": "2026-11-27",
+    "t": "Bataclan : le médecin du RAID raconte l’horreur (avec Matthieu Langlois)",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "VA Plus",
+    "d": 1320,
+    "id": "FSEVHRppUNw",
+    "l": "fr",
+    "p": "2026-11-25",
+    "t": "ARCOM : la gauche découvre le PLURALISME ? (décryptage)",
+    "tags": [
+     "Politique française"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
    }
   ],
   "label": "Géopolitique & politique",
@@ -4376,6 +4571,199 @@
      "Guerres mondiales"
     ],
     "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "FranceLocalHistory",
+    "d": 2097,
+    "id": "VKVuxLXtgho",
+    "l": "fr",
+    "p": "2026-11-27",
+    "t": "Toute l'histoire du Moyen Âge en France | En 35 minutes",
+    "tags": [
+     "Moyen Âge"
+    ],
+    "w": "Ton choix · chaîne que tu as ajoutée"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "FranceLocalHistory",
+    "d": 2176,
+    "id": "_MdpKNdxJeA",
+    "l": "fr",
+    "p": "2026-11-26",
+    "t": "Toutes les guerres de la France et comment elles se sont terminées | En 36 minutes",
+    "tags": [
+     "Histoire de France"
+    ],
+    "w": "Ton choix · chaîne que tu as ajoutée"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "FranceLocalHistory",
+    "d": 2098,
+    "id": "GpTIIEyRt2c",
+    "l": "fr",
+    "p": "2026-11-25",
+    "t": "Pourquoi la jeunesse française fait plier l'État ? En 34 minutes",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Ton choix · chaîne que tu as ajoutée"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Histony",
+    "d": 4399,
+    "id": "Um8qfwV6pD4",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "Un temps d'apprentissages - De 1848 à 1870, épisode 8",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Sélection de départ · histoire par un historien"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 7144,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "yq-un2QqHl8",
+    "l": "en",
+    "p": "2026-11-29",
+    "t": "Stephen vs Matilda: England’s Most Brutal and Chaotic Civil War",
+    "tags": [
+     "Époque moderne"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1038,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "p5xloHaYmvU",
+    "l": "en",
+    "p": "2026-11-26",
+    "t": "Was Japan Really Like Medieval Europe?",
+    "tags": [
+     "Moyen Âge",
+     "Europe & UE"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1251,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "Ye8WocCrnH0",
+    "l": "en",
+    "p": "2026-11-24",
+    "t": "The Most Civilized Battle in History - Fontenoy 1745",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1157,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "AEwH8oQk6H8",
+    "l": "en",
+    "p": "2022-05-10",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Fall of the Philippines - Pacific War #25 Animated Historical DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1051,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "LyHqNY_p27Y",
+    "l": "en",
+    "p": "2022-05-17",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Fall of Burma - Pacific War #26 Animated Historical DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1055,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "6Ta_eum5hdU",
+    "l": "en",
+    "p": "2022-05-24",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "How Japan Responded to the Doolittle Raid - Pacific War #27 Animated Historical DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1522,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "p1qKon2rdzk",
+    "l": "en",
+    "p": "2022-06-02",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Battle of Midway - Pacific War #28 Animated Historical DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Kings and Generals",
+    "d": 1120,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "7ayfLluk-go",
+    "l": "en",
+    "p": "2022-06-07",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Japanese Invasion of Alaska - Pacific War #29 Animated Historical DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
    }
   ],
   "label": "Histoire",
@@ -4922,7 +5310,7 @@
    {
     "a": "2026-11-11",
     "c": "Adam Neely",
-    "d": 2783,
+    "d": 2770,
     "hn": 0,
     "hnAt": "2026-11-11",
     "id": "kIMIlLx4DIc",
@@ -5543,6 +5931,131 @@
      "Analyse de morceaux"
     ],
     "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 3602,
+    "hn": 1,
+    "hnAt": "2026-11-30",
+    "id": "CtxuF6wESZA",
+    "l": "en",
+    "p": "2026-11-27",
+    "t": "The Peter Gabriel Interview",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Sélection de départ · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 3040,
+    "hn": 2,
+    "hnAt": "2026-11-30",
+    "id": "qiBgj8pk0fA",
+    "l": "en",
+    "p": "2026-11-25",
+    "t": "The Mick Jagger Interview",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Sélection de départ · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 1108,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "Tc6Z8PBAXWE",
+    "l": "en",
+    "p": "2020-03-30",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Semi-Charmed Life\" THIRD EYE BLIND",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 988,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "Y-iVuV__cD8",
+    "l": "en",
+    "p": "2020-03-23",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Don't Look Back In Anger\" OASIS",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 792,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "LPNHwwXh3Ks",
+    "l": "en",
+    "p": "2020-03-19",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Just Like Heaven\" The Cure",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 1236,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "PWp417CF7fY",
+    "l": "en",
+    "p": "2020-03-03",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? “Rocket Man” ELTON JOHN",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Rick Beato",
+    "d": 831,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "M7d7AL5Tvn4",
+    "l": "en",
+    "p": "2020-02-08",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"\"Superstition\" Stevie Wonder",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
    }
   ],
   "label": "Musique",
@@ -5865,6 +6378,19 @@
      "Philosophie morale"
     ],
     "w": "Sélection de départ · philosophie par un prof de philo"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Linguisticae",
+    "d": 1619,
+    "id": "-QcQf29_Xic",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "Les mots fantômes de la langue française",
+    "tags": [
+     "Langue française"
+    ],
+    "w": "Sélection de départ · linguistique"
    }
   ],
   "label": "Philo, lettres & langue",
@@ -7061,6 +7587,47 @@
      "Physique"
     ],
     "w": "Sélection de départ · les maths visualisées, référence mondiale"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Science Étonnante",
+    "d": 3344,
+    "id": "EWgTHGFVvmI",
+    "l": "fr",
+    "p": "2026-11-27",
+    "t": "De quoi seront faites les batteries du futur ? [Le PEPR Batteries]",
+    "tags": [
+     "Physique"
+    ],
+    "w": "Sélection de départ · physique et IA par un docteur en physique"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Veritasium",
+    "d": 1684,
+    "hn": 0,
+    "hnAt": "2026-11-30",
+    "id": "WbM7GP7QoEM",
+    "l": "en",
+    "p": "2026-11-25",
+    "t": "Scientists Said This Wave Was Impossible",
+    "tags": [
+     "Physique"
+    ],
+    "w": "Sélection de départ · physique contre-intuitive"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Balade Mentale",
+    "d": 2286,
+    "id": "sarvxhdbclA",
+    "l": "fr",
+    "p": "2026-11-29",
+    "t": "L'île que les humains n'auraient jamais dû découvrir",
+    "tags": [
+     "Physique"
+    ],
+    "w": "Sélection de départ · astronomie et cosmos, très visuel"
    }
   ],
   "label": "Sciences",
@@ -7580,6 +8147,19 @@
      "IA"
     ],
     "w": "Sélection de départ · émission tech et IA"
+   },
+   {
+    "a": "2026-11-30",
+    "c": "Aywen",
+    "d": 1731,
+    "id": "tsuOeATXm78",
+    "l": "fr",
+    "p": "2026-11-25",
+    "t": "J’ai donné 24h à une IA pour créer le prochain jeu viral de Steam",
+    "tags": [
+     "IA"
+    ],
+    "w": "Ton choix · informatique et défis de code"
    }
   ],
   "label": "Tech & numérique",
