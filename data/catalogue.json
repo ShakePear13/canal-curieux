@@ -769,6 +769,21 @@
      "Monnaie & banques centrales"
     ],
     "w": "Sélection de départ · référence de la vulgarisation économique en français"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Money & Macro",
+    "d": 1303,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "ZVb7ImStCNE",
+    "l": "en",
+    "p": "2026-12-11",
+    "t": "How Singapore ‘solved’ the housing crisis",
+    "tags": [
+     "Capitalisme & croissance"
+    ],
+    "w": "Sélection de départ · macroéconomie par un économiste"
    }
   ],
   "label": "Économie",
@@ -2360,6 +2375,61 @@
      "Bourse"
     ],
     "w": "Sélection de départ · ex-gérant de fonds, finance et marchés"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Nicolas Chéron",
+    "d": 1294,
+    "id": "N4YciyJ54s8",
+    "l": "fr",
+    "p": "2026-12-10",
+    "t": "ProRealTime Mobile : l'appli bourse gratuite que j'utilise",
+    "tags": [
+     "Bourse"
+    ],
+    "w": "Ton choix · stratégie boursière et lecture des marchés"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Finary",
+    "d": 1528,
+    "id": "usSylCA_BqI",
+    "l": "fr",
+    "p": "2026-12-13",
+    "t": "Le piège caché d'investir sans épargne",
+    "tags": [
+     "Bourse",
+     "ETF & placement"
+    ],
+    "w": "Ton choix · patrimoine et investissement expliqués"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Finary",
+    "d": 1233,
+    "id": "QRGXtzLy1Pk",
+    "l": "fr",
+    "p": "2026-12-09",
+    "t": "Pourquoi l'Inde n'arrive pas à devenir la Chine",
+    "tags": [
+     "Bourse"
+    ],
+    "w": "Ton choix · patrimoine et investissement expliqués"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Patrick Boyle",
+    "d": 2236,
+    "hn": 1,
+    "hnAt": "2026-12-14",
+    "id": "Y75duRIVflM",
+    "l": "en",
+    "p": "2026-12-12",
+    "t": "What Happens If AI Breaks the Math Behind Bitcoin?",
+    "tags": [
+     "Crypto"
+    ],
+    "w": "Sélection de départ · ex-gérant de fonds, finance et marchés"
    }
   ],
   "label": "Finance & bourse",
@@ -2818,7 +2888,7 @@
    {
     "a": "2026-11-11",
     "c": "LEGEND",
-    "d": 3156,
+    "d": 3049,
     "id": "Ur99xxoddVg",
     "l": "fr",
     "p": "2026-11-10",
@@ -3411,6 +3481,97 @@
      "Géopolitique"
     ],
     "w": "Sélection de départ · géographie et géopolitique"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Sarah Knafo",
+    "d": 9011,
+    "id": "KgDiRTbE-Zs",
+    "l": "fr",
+    "p": "2026-12-07",
+    "t": "Sarah Knafo face à BFMTV et Jérôme Guedj.",
+    "tags": [
+     "Politique française"
+    ],
+    "w": "Ton choix · prises de parole de Sarah Knafo"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "LEGEND",
+    "d": 7132,
+    "id": "8r2QtK6NkFg",
+    "l": "fr",
+    "p": "2026-12-13",
+    "t": "COUPLE BDSM : ELLE EST SOUMISE À SON COPAIN 24H/24 ET DORT MÊME DANS UN PANIER POUR CHIEN",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "LEGEND",
+    "d": 4956,
+    "id": "xcZE0fqXVXs",
+    "l": "fr",
+    "p": "2026-12-11",
+    "t": "POURQUOI 1 ENTREPRENEUR SUR 2 ÉCHOUE ? PATRON MILLIONNAIRE, SES MEILLEURS CONSEILS POUR RÉUSSIR",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "LEGEND",
+    "d": 7241,
+    "id": "QewzTTc-VPQ",
+    "l": "fr",
+    "p": "2026-12-09",
+    "t": "DAVID LISNARD : LA SURPRISE DE 2027 ? SES CONFIDENCES LES PLUS INTIMES, SES DRAMES ET SES PEURS",
+    "tags": [
+     "Politique française"
+    ],
+    "w": "Ton choix · grands entretiens"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "VA Plus",
+    "d": 2480,
+    "id": "njH-dYqXVSM",
+    "l": "fr",
+    "p": "2026-12-13",
+    "t": "Les féministes défendent-elles vraiment toutes les femmes ? (avec Claire Geronimi)",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "VA Plus",
+    "d": 1282,
+    "id": "wHVx2MEW7EU",
+    "l": "fr",
+    "p": "2026-12-11",
+    "t": "« No contact » : le tonton FACHO passera Noël tout seul (décryptage)",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "VA Plus",
+    "d": 755,
+    "id": "m8SoX3CMPIY",
+    "l": "fr",
+    "p": "2026-12-09",
+    "t": "On est allés au meeting de Raphaël Glucksmann",
+    "tags": [
+     "Géopolitique"
+    ],
+    "w": "Ton choix · format magazine de VA Plus"
    }
   ],
   "label": "Géopolitique & politique",
@@ -5131,6 +5292,172 @@
      "Guerres mondiales"
     ],
     "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "FranceLocalHistory",
+    "d": 2260,
+    "id": "WzZI7T4gQLc",
+    "l": "fr",
+    "p": "2026-12-07",
+    "t": "Pourquoi la France a vendu la Louisiane ? En 37 minutes",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Ton choix · chaîne que tu as ajoutée"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Histony",
+    "d": 10649,
+    "id": "I16uGUj-L8I",
+    "l": "fr",
+    "p": "2026-12-11",
+    "t": "Sarkozy, la Libye et les victimes du DC-10 - Entretien avec Constantin Maxudian",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Sélection de départ · histoire par un historien"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 15472,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "tlODYUe1eLo",
+    "l": "en",
+    "p": "2026-12-13",
+    "t": "Why Gallipoli Couldn’t Save the Ottomans - The Empire's Final War",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1183,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "16X8x9WBZBk",
+    "l": "en",
+    "p": "2026-12-10",
+    "t": "How Ukraine Is Taking Back Ground, while Russia Loses Momentum",
+    "tags": [
+     "Histoire générale"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1312,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "b2L000Cw1iY",
+    "l": "en",
+    "p": "2026-12-08",
+    "t": "How Napoleon Changed America Without Invading It",
+    "tags": [
+     "Époque moderne"
+    ],
+    "w": "Sélection de départ · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1064,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "42mm2gUjJzQ",
+    "l": "en",
+    "p": "2022-07-19",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Invasion of Buna-Gona - Pacific War #35 DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1042,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "MWan4wEb2Ro",
+    "l": "en",
+    "p": "2022-07-26",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Battle of Kokoda - Pacific War #36 DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1264,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "ro7rgxYeK_8",
+    "l": "en",
+    "p": "2022-08-02",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Invasion of Solomon Islands - Pacific War #37 DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1180,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "z_gXrpSCrvM",
+    "l": "en",
+    "p": "2022-08-09",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Battle of Savo Island - Pacific War #38 DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Kings and Generals",
+    "d": 1180,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "QJ3YN-QFYbI",
+    "l": "en",
+    "p": "2022-08-16",
+    "s": {
+     "loose": true,
+     "name": "Kings and Generals – Pacific War"
+    },
+    "t": "Raid on Makin Island - Pacific War #39 DOCUMENTARY",
+    "tags": [
+     "Guerres mondiales"
+    ],
+    "w": "Fait partie d'une série · histoire militaire en cartes animées"
    }
   ],
   "label": "Histoire",
@@ -5396,6 +5723,21 @@
     "t": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
     "tags": [
      "Nucléaire"
+    ],
+    "w": "Sélection de départ · ingénierie expliquée"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Real Engineering",
+    "d": 807,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "A2jVyZbmw7A",
+    "l": "en",
+    "p": "2026-12-12",
+    "t": "The Insane Engineering of Nokia 3310",
+    "tags": [
+     "Industrie & infrastructures"
     ],
     "w": "Sélection de départ · ingénierie expliquée"
    }
@@ -6559,6 +6901,131 @@
      "name": "Rick Beato – What Makes This Song Great?"
     },
     "t": "What Makes This Song Great? \"Vancouver\" JEFF BUCKLEY",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 4203,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "7yySYkwfdAc",
+    "l": "en",
+    "p": "2026-12-13",
+    "t": "Ashley Gorley Has Written More #1 Songs Than Anyone…And It’s Not Even Close",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Sélection de départ · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 902,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "gWbsAA5WqTI",
+    "l": "en",
+    "p": "2026-12-09",
+    "t": "My Top 10 Songs of 2026",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Sélection de départ · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 779,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "ZB_bJAllmV0",
+    "l": "en",
+    "p": "2019-08-22",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Murder by Numbers\" The Police",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 1012,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "hNxqHopIrR0",
+    "l": "en",
+    "p": "2019-08-16",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Angie\" THE ROLLING STONES",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 1256,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "EW_ZgvKA63Y",
+    "l": "en",
+    "p": "2019-07-17",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Electric Sunrise\" PLINI",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 824,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "4VACz7M2D9M",
+    "l": "en",
+    "p": "2019-06-29",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Walk\" PANTERA",
+    "tags": [
+     "Analyse de morceaux"
+    ],
+    "w": "Fait partie d'une série · un producteur décortique les morceaux"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Rick Beato",
+    "d": 996,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "WH40KKypNys",
+    "l": "en",
+    "p": "2019-06-10",
+    "s": {
+     "loose": true,
+     "name": "Rick Beato – What Makes This Song Great?"
+    },
+    "t": "What Makes This Song Great? \"Duality\" SLIPKNOT",
     "tags": [
      "Analyse de morceaux"
     ],
@@ -8152,7 +8619,7 @@
    {
     "a": "2026-12-07",
     "c": "Kurzgesagt",
-    "d": 395,
+    "d": 386,
     "hn": 3,
     "hnAt": "2026-12-07",
     "id": "_Jm620Z6wyo",
@@ -8201,6 +8668,34 @@
     "l": "fr",
     "p": "2026-12-06",
     "t": "Un voyage vertigineux aux frontières de la vitesse lumière",
+    "tags": [
+     "Physique"
+    ],
+    "w": "Sélection de départ · astronomie et cosmos, très visuel"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Veritasium",
+    "d": 2248,
+    "hn": 0,
+    "hnAt": "2026-12-14",
+    "id": "A_5xGnBny0k",
+    "l": "en",
+    "p": "2026-12-07",
+    "t": "Stealth is so much weirder than I thought...",
+    "tags": [
+     "Physique"
+    ],
+    "w": "Sélection de départ · physique contre-intuitive"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Balade Mentale",
+    "d": 1354,
+    "id": "DubO-6okm-U",
+    "l": "fr",
+    "p": "2026-12-13",
+    "t": "La maladie qui détourne les règles de la vie",
     "tags": [
      "Physique"
     ],
@@ -8763,6 +9258,32 @@
      "IA"
     ],
     "w": "Ton choix · informatique et défis de code"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Aywen",
+    "d": 1090,
+    "id": "tLnsRIuGUTg",
+    "l": "fr",
+    "p": "2026-12-10",
+    "t": "Combien m'a rapporté mon studio de jeux en 2026",
+    "tags": [
+     "Programmation"
+    ],
+    "w": "Ton choix · informatique et défis de code"
+   },
+   {
+    "a": "2026-12-14",
+    "c": "Underscore_",
+    "d": 1375,
+    "id": "-RZ42Cb2h-g",
+    "l": "fr",
+    "p": "2026-12-08",
+    "t": "La trouvaille inquiétante d'un crypto-bro dans son Ledger",
+    "tags": [
+     "Programmation"
+    ],
+    "w": "Sélection de départ · émission tech et IA"
    }
   ],
   "label": "Tech & numérique",
